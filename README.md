@@ -4,6 +4,8 @@
 
 🔗 **[luizaboldt.com.br](https://luizaboldt.com.br)**
 
+![Página inicial do site](prints/1-pagina-inicial.png)
+
 ## O desafio
 
 Uma autora independente precisava vender o livro direto ao leitor e manter o site sozinha, sem depender de um técnico a cada mudança.
@@ -16,6 +18,8 @@ Uma autora independente precisava vender o livro direto ao leitor e manter o sit
 - Venda sob encomenda, com aviso de prazo
 
 ## O painel da autora
+
+![Painel da autora, em uma versão de demonstração](prints/2-painel.png)
 
 - **Pedidos**: o que falta postar, com envio do código de rastreio ao cliente
 - **Estoque e preço** de cada edição
